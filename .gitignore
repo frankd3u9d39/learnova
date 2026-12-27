@@ -1,0 +1,15 @@
+# installed packages and builds
+node_modules
+dist
+
+# secret keys
+.env
+
+# the code in these two folders stays on this computer: only the empty folders are published
+/backend/*
+!/backend/.gitkeep
+/Ai service/*
+!/Ai service/.gitkeep
+
+# brand files stay on this computer
+/brand/
